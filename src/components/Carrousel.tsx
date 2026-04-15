@@ -5,6 +5,7 @@ import logo4 from "../assets/logo-04.png";
 import logo5 from "../assets/logo-05.png";
 import logo6 from "../assets/logo-06.png";
 
+
 function Carrousel() {
   const marcas = [logo1, logo2, logo3, logo4, logo5, logo6];
   return (

@@ -4,6 +4,51 @@ import Navbar from "./components/Navbar";
 import Megafono from "./assets/megafono.svg";
 import Carrousel from "./components/Carrousel";
 import CardState from "./components/CardsState";
+import img1 from "./assets/banner-inside-card-01.png";
+import img2 from "./assets/banner-inside-card-02.png";
+import img3 from "./assets/banner-inside-card-03.png";
+import img4 from "./assets/banner-inside-card-04.png";
+import img5 from "./assets/banner-inside-card-05.png";
+import img6 from "./assets/banner-inside-card-06.png";
+
+const cardsProperty = [
+  {
+    title: "Seach engine optimization",
+    cta: "Lear more",
+    img: img1,
+    design: "light",
+  },
+  {
+    title: "Pay-per-click advertising",
+    cta: "Lear more",
+    img: img2,
+    design: "green",
+  },
+  {
+    title: "Social Media Marketing",
+    cta: "Lear more",
+    img: img3,
+    design: "dark",
+  },
+  {
+    title: "Email Marketing",
+    cta: "Lear more",
+    img: img4,
+    design: "light",
+  },
+  {
+    title: "Content Creation",
+    cta: "Lear more",
+    img: img5,
+    design: "green",
+  },
+  {
+    title: "Analytics and Tracking",
+    cta: "Lear more",
+    img: img6,
+    design: "dark",
+  },
+] as const;
 
 function App() {
   return (
@@ -41,7 +86,23 @@ function App() {
       </Section>
 
       <Section>
-          <CardState />
+        <div className="grid grid-cols-2 w-full gap-5 max-w-[1380px]">
+          {cardsProperty.map((item, index) => (
+            <CardState
+              key={index}
+              title={item.title}
+              img={item.img}
+              cta={item.cta}
+              design={item.design}
+            />
+          ))}
+        </div>
+      </Section>
+      
+      <Section>
+        <div>
+          
+        </div>
       </Section>
     </div>
   );

@@ -52,7 +52,7 @@ const cardsProperty = [
 
 function App() {
   return (
-    <div className="flex flex-col content-center p-2 w-[1400px] mx-auto">
+    <div className="flex flex-col content-center p-2 w-[1400px] xl:w-[900px] mx-auto">
       <Navbar />
       <Section>
         <div className="w-[40%] flex flex-col justify-center gap-3">
@@ -68,8 +68,8 @@ function App() {
             Book a consultation
           </button>
         </div>
-        <div className="w-[60%] flex items-center justify-center">
-          <img className="" src={Megafono} alt="" />
+        <div className="w-full md:w-1/2 lg:w-2/4 aspect-video overflow-hidde flex items-center justify-center">
+          <img className="w-full object-fit" src={Megafono} alt="" />
         </div>
       </Section>
       <Carrousel />
